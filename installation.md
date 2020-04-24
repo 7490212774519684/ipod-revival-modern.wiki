@@ -23,7 +23,7 @@ You will need to download the following in order for this to work:
 
 Instructions:
 
-1.Download custom theme tools:
+1. Download custom theme tools:
 [Hiby R3](https://drive.google.com/drive/folders/1ne36SIuYUYRqQnMaWUb71YOEX4UPy_k3)
 [Hiby R3 Pro](https://drive.google.com/drive/folders/1d8hAzMUYp4aBZNs04__Za6pRcaT7vhnp)
 2. Download Repository, you will need Litegui, Font and Layout folder only.
